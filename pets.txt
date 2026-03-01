@@ -1,4 +1,0 @@
-jane 1
-bird 3
-junior 4
-addy 6
