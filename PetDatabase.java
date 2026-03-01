@@ -1,3 +1,12 @@
+// Sources:
+//https://docs.oracle.com/javase/8/docs/api/java/util/Scanner.html
+//https://docs.oracle.com/javase/8/docs/api/java/io/File.html
+//https://docs.oracle.com/javase/8/docs/api/java/io/PrintWriter.html
+//https://docs.github.com/en/issues
+//https://docs.github.com/en/issues planning-and-tracking-with-projects
+
+
+
 import java.io.File;
 import java.io.IOException;
 import java.io.PrintWriter;
